@@ -1,0 +1,69 @@
+1. Scenario:
+
+A user adds a product to the cart, but the seller disables that specific variant (e.g., size or color) later. When the user returns, the variant is no longer available.
+
+TC1: Verify selected variant shows “Unavailable”
+TC2: Verify user is prompted to choose another variant
+
+2. Scenario:
+
+A user adds an item to the cart, but the product gets marked as “inactive” by admin due to quality issues. The user revisits the cart after some time.
+
+TC1: Verify product is marked as inactive/unavailable
+TC2: Verify checkout is restricted for that product
+
+3. Scenario:
+
+A user adds an item to the cart, but shipping is no longer available to the user’s location later. The user proceeds to checkout.
+
+TC1: Verify shipping restriction message is shown
+TC2: Verify order cannot be placed
+
+4. Scenario:
+
+A user adds an item to the cart and applies a coupon. Later, the product becomes out of stock before checkout.
+
+TC1: Verify coupon is removed or not applied
+TC2: Verify user sees out-of-stock message
+
+5. Scenario:
+
+A user adds an item to the cart, but the seller changes the minimum order quantity requirement later.
+
+TC1: Verify system enforces new minimum quantity
+TC2: Verify proper validation message is displayed
+
+6. Scenario:
+
+A user adds an item to the cart, but the product category is restricted (e.g., age-restricted) later. The user tries to checkout.
+
+TC1: Verify age restriction validation is triggered
+TC2: Verify checkout is blocked if criteria not met
+
+7. Scenario:
+
+A user adds an item to the cart, but the product is marked as “pre-order only” later instead of regular purchase.
+
+TC1: Verify product shows pre-order status
+TC2: Verify checkout flow changes accordingly
+
+8. Scenario:
+
+A user adds an item to the cart, but backend updates tax rules before checkout. The user proceeds to payment.
+
+TC1: Verify updated tax is applied
+TC2: Verify total amount is recalculated correctly
+
+9. Scenario:
+
+A user adds an item to the cart, but the seller disables Cash on Delivery (COD) later. The user selects COD at checkout.
+
+TC1: Verify COD option is disabled
+TC2: Verify user is prompted to choose another payment method
+
+10. Scenario:
+
+A user adds an item to the cart, but the platform introduces a purchase limit per user later. The user exceeds the limit.
+
+TC1: Verify system enforces purchase limit
+TC2: Verify error message is displayed for excess quantity
